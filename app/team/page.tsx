@@ -62,7 +62,7 @@ export default function TeamPage() {
   }, [cursorX, cursorY]);
 
   return (
-    <main className="home-page" style={{ position: "relative", minHeight: "100vh" }}>
+    <main className="home-page subpage-layout" style={{ position: "relative", minHeight: "100vh" }}>
       {/* 1. Custom Follow Cursor */}
       <motion.div
         className={`custom-cursor${isCursorHovering ? " is-hovering" : ""}`}
@@ -81,7 +81,7 @@ export default function TeamPage() {
 
           <nav aria-label="Primary navigation" className="nav-pill">
             {navigationLinks.map((link) => (
-              <a href={`/${link.href}`} key={link.label}>
+              <a href={link.href} key={link.label}>
                 {link.label}
               </a>
             ))}
@@ -126,7 +126,7 @@ export default function TeamPage() {
               <img alt="" src={homePageData.footerLogo} />
               <nav aria-label="Footer navigation" className="footer-nav">
                 {navigationLinks.map((link) => (
-                  <a href={`/${link.href}`} key={link.label}>
+                  <a href={link.href} key={link.label}>
                     {link.label}
                   </a>
                 ))}

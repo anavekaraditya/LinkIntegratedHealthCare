@@ -203,6 +203,37 @@ button {
   transition: all 0.3s ease;
 }
 
+/* Subpage Topbar Specifics (when not scrolled, on a white/light page background) */
+.subpage-layout .topbar:not(.is-scrolled) {
+  border-bottom: 1px solid rgba(11, 19, 23, 0.08);
+}
+
+.subpage-layout .topbar:not(.is-scrolled) .brand-mark img {
+  filter: none;
+}
+
+.subpage-layout .topbar:not(.is-scrolled) .nav-pill a {
+  color: rgba(11, 19, 23, 0.7);
+}
+
+.subpage-layout .topbar:not(.is-scrolled) .nav-pill a:hover,
+.subpage-layout .topbar:not(.is-scrolled) .nav-pill a:focus-visible {
+  background: rgba(11, 19, 23, 0.05);
+  color: var(--ink-900);
+}
+
+.subpage-layout .topbar:not(.is-scrolled) .ghost-link {
+  background: rgba(11, 19, 23, 0.04);
+  border-color: rgba(11, 19, 23, 0.15);
+  color: rgba(11, 19, 23, 0.8);
+}
+
+.subpage-layout .topbar:not(.is-scrolled) .ghost-link:hover,
+.subpage-layout .topbar:not(.is-scrolled) .ghost-link:focus-visible {
+  background: rgba(11, 19, 23, 0.08);
+  color: var(--ink-900);
+}
+
 .topbar.is-scrolled .ghost-link {
   min-height: 38px;
   padding: 6px 18px;
