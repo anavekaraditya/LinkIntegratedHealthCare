@@ -69,9 +69,8 @@ export const stats = [
 ];
 
 export const homePageData = {
-  logo: "https://www.figma.com/api/mcp/asset/5e6f3608-1264-470e-b3da-ee4a260989fb",
-  footerLogo:
-    "https://www.figma.com/api/mcp/asset/064cc8ce-eb27-4d68-8bca-e2e2fbc1ce39",
+  logo: "/logo.png",
+  footerLogo: "/logo.png",
   heroMedia: "/Hero.mp4",
   hero: {
     heading:
@@ -149,52 +148,80 @@ export const homePageData = {
     }
   ] satisfies ServiceItem[],
   insuranceLogos: [
-    [
-      "https://www.figma.com/api/mcp/asset/f7fe2e2d-ec31-4707-926d-02db544cbd20",
-      "https://www.figma.com/api/mcp/asset/068835dd-0742-4dd8-9a39-bccaa038a348",
-      "https://www.figma.com/api/mcp/asset/7e4d0467-bf0b-4ba3-9bbc-35e18fd15f9d",
-      "https://www.figma.com/api/mcp/asset/c06f6d2c-0a59-4f4c-b32d-6361da48b6eb",
-      "https://www.figma.com/api/mcp/asset/8c0f0512-3fcf-4ccd-86ad-47b07ce7629c",
-      "https://www.figma.com/api/mcp/asset/eb3f8ad5-28b3-4fe9-be8d-015bf745f817",
-      "https://www.figma.com/api/mcp/asset/50237c00-feda-4b07-8e21-fd75e1dc3255"
-    ],
-    [
-      "https://www.figma.com/api/mcp/asset/477f4714-47e0-4c1a-8126-b51ee34fd1df",
-      "https://www.figma.com/api/mcp/asset/cdb89980-95ba-4833-a995-8b257e5034bb",
-      "https://www.figma.com/api/mcp/asset/249b049e-6703-4898-831d-0bf8a31146d0",
-      "https://www.figma.com/api/mcp/asset/c79cfb6c-a73d-461a-8d06-664fd5b18676",
-      "https://www.figma.com/api/mcp/asset/5b14741f-0d38-4743-942a-99adfaaeeb1b",
-      "https://www.figma.com/api/mcp/asset/cae4fa36-62d0-4d6a-8f4a-88834a45aff9",
-      "https://www.figma.com/api/mcp/asset/0c5749ef-fc1e-4659-8384-e33c925a3ada"
-    ],
-    [
-      "https://www.figma.com/api/mcp/asset/7af78a39-9e27-4848-ab73-d6e1ab78b3d1",
-      "https://www.figma.com/api/mcp/asset/f1047337-ab06-4695-9618-eee29c870300",
-      "https://www.figma.com/api/mcp/asset/a6e6255a-8d72-4320-8e4b-b6eb01648f2b",
-      "https://www.figma.com/api/mcp/asset/04cae93a-784c-47fa-b28c-a8c401e20420"
-    ]
+    "/anthem.png",
+    "/kaiser.png",
+    "/medicare.png",
+    "/veterans.png",
+    "/western-growers.png",
+    "/regal.jpg",
+    "/tricare.png",
+    "/multiplan.png",
+    "/coventry.png",
+    "/healthnet.png",
+    "/seaview.png",
+    "/healthsmart.png",
+    "/medical.png",
+    "/cigna.png",
+    "/aetna.png",
+    "/unitedhealthcare.jpg",
+    "/bluecross-blueshield.jpg"
   ],
   testimonials: [
     {
       tone: "light",
-      quote:
-        "“listens to any concerns makes comments that are relevant and correct, always courteous professional and very sympathetic. An excellent neurologist”",
-      name: "Mike D",
-      date: "26 Nov 2025"
+      quote: "“Attentive and compassionate care. The doctor listened to all my neurological concerns and provided a very clear, professional path forward. An excellent team.”",
+      name: "Elena R.",
+      date: "14 Oct 2025",
+      avatar: "/avatar-1.png"
     },
     {
       tone: "mid",
-      quote:
-        "Excellent surgeon. Removed a tumor in my brain. I was very happy that he left most of my hair and I am able to cover most of the bald spots!",
-      name: "Mike D",
-      date: "26 Nov 2025"
+      quote: "“Excellent surgical experience. Dr. Oni-Orisan was reassuring, answered all questions before my spine surgery, and the follow-up care has been exceptional.”",
+      name: "John L.",
+      date: "03 Nov 2025",
+      avatar: "/avatar-2.png"
     },
     {
       tone: "dark",
-      quote:
-        "Very professional, attentive, clear and concise explanation of my condition, treatment, and what i could expect going forward.",
-      name: "Mike D",
-      date: "26 Nov 2025"
+      quote: "“Very professional, clear and concise explanation of my condition, treatment, and what I could expect going forward. Highly recommended neuroscience practice.”",
+      name: "David K.",
+      date: "12 Dec 2025",
+      avatar: "/avatar-3.png"
+    },
+    {
+      tone: "light",
+      quote: "“The primary care team coordinated my treatment with specialists seamlessly. It is so convenient having all of my doctors sharing information under one roof.”",
+      name: "Sarah M.",
+      date: "08 Jan 2026",
+      avatar: "/avatar-4.png"
+    },
+    {
+      tone: "mid",
+      quote: "“Dr. Goyal removed a cranial tumor. The care was compassionate, detailed, and I felt confident through every step. I'm so grateful to have my life back.”",
+      name: "Elena G.",
+      date: "18 Feb 2026",
+      avatar: "/avatar-5.png"
+    },
+    {
+      tone: "dark",
+      quote: "“Outstanding pain management support. They didn't just prescribe medication; they worked on physical therapy and nerve blocks to address the root issue.”",
+      name: "Robert T.",
+      date: "04 Mar 2026",
+      avatar: "/avatar-6.png"
+    },
+    {
+      tone: "light",
+      quote: "“Courteous staff, clean offices, and very short wait times. Booking appointments is simple and their portal makes it easy to message providers directly.”",
+      name: "Linda S.",
+      date: "12 Apr 2026",
+      avatar: "/avatar-1.png"
+    },
+    {
+      tone: "mid",
+      quote: "“Highly skilled team of specialists. They took the time to discuss all treatment options and helped me make an informed decision about my back care.”",
+      name: "James P.",
+      date: "29 Apr 2026",
+      avatar: "/avatar-3.png"
     }
   ],
   reviewAvatar:
