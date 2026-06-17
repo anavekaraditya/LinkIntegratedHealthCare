@@ -210,7 +210,7 @@ export function HomePage() {
             <div className="hero-split-left">
               <h1>
                 <span className="hero-ux-line">Care.</span>
-                <span className="hero-ux-line">Every Day.</span>
+                <span className="hero-ux-line">Every&nbsp;Day.</span>
                 <span className="hero-ux-line">Better.</span>
               </h1>
             </div>
